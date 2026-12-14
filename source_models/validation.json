@@ -1,0 +1,201 @@
+{
+  "checks": [
+    {
+      "file": "models/badtz_maru.glb",
+      "bytes": 1614536,
+      "triangles": 47718,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/cinnamoroll.glb",
+      "bytes": 1371984,
+      "triangles": 39016,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/hello_kitty.glb",
+      "bytes": 2570292,
+      "triangles": 71592,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/keroppi.glb",
+      "bytes": 1771156,
+      "triangles": 48528,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/kuromi.glb",
+      "bytes": 1653332,
+      "triangles": 46580,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/lod/badtz_maru_lod.glb",
+      "bytes": 959632,
+      "triangles": 28000,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/lod/cinnamoroll_lod.glb",
+      "bytes": 974840,
+      "triangles": 28000,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/lod/hello_kitty_lod.glb",
+      "bytes": 1041924,
+      "triangles": 28000,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/lod/keroppi_lod.glb",
+      "bytes": 1015488,
+      "triangles": 28000,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/lod/kuromi_lod.glb",
+      "bytes": 993340,
+      "triangles": 28000,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/lod/my_melody_lod.glb",
+      "bytes": 980324,
+      "triangles": 28000,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/lod/pompompurin_lod.glb",
+      "bytes": 978004,
+      "triangles": 28000,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 5.960464477539063e-08,
+      "status": "pass"
+    },
+    {
+      "file": "models/my_melody.glb",
+      "bytes": 1373132,
+      "triangles": 38916,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    },
+    {
+      "file": "models/pompompurin.glb",
+      "bytes": 1518756,
+      "triangles": 43504,
+      "skins": 1,
+      "joints": 10,
+      "clips": [
+        "Idle",
+        "Walk",
+        "LookAround"
+      ],
+      "max_weight_sum_error": 0,
+      "status": "pass"
+    }
+  ],
+  "result": "14 GLB exports passed binary, mesh, skin and animation structural checks"
+}

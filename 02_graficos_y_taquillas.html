@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Sweet Nightmare — Vestuario 07</title>
+<link rel="stylesheet" href="assets/css/graphics.css">
+<link rel="stylesheet" href="assets/css/demo-nav.css">
+<link rel="icon" type="image/webp" href="assets/images/rubens-team-games.webp">
+<script src="assets/js/demo-nav.js"></script>
+</head>
+<body>
+<div id="viewport" aria-label="Vestuario tridimensional de Sweet Paradise. Arrastra para mirar; pulsa E para entrar o salir de la taquilla."></div>
+<div id="vignette"></div><div id="grain" aria-hidden="true"></div>
+<div class="interface" id="interface">
+<header class="topbar"><div class="brand"><div class="brandmark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M14 15C8 3 2 7 3 15c-1 8 5 12 11 1M18 15C24 3 30 7 29 15c1 8-5 12-11 1" stroke="currentColor" stroke-width="1.3"/><ellipse cx="16" cy="15.5" rx="3" ry="4" stroke="currentColor" stroke-width="1.3"/></svg></div><div><div class="brand-name">SWEET NIGHTMARE</div><div class="brand-meta">UN LUGAR PARA QUEDARSE</div></div></div><nav class="toplinks" aria-label="Navegación"><a class="sn-site-link" href="index.html" target="_top" aria-label="Volver a la web del proyecto"><span class="navtext">La web</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="m2 8 6-5 6 5M4 7v7h8V7"/></svg></a><a href="./01_menu_y_interfaces.html"><span class="navtext">Volver al menú</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a><button class="iconbtn" id="hideUI" title="Ocultar interfaz; toca la escena o pulsa H para volver" aria-label="Ocultar interfaz; toca la escena o pulsa H para volver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button></nav></header>
+<div class="view-label"><b>VESTUARIO 07</b><span>/</span><span id="stateLabel">EXPLORA EL AMBIENTE</span></div>
+<div class="side-note">SWEET PARADISE · ZONA DE PERSONAL</div>
+<div class="target-label" id="targetLabel" aria-hidden="true"><i class="dot"></i><i class="line"></i><span>07 · TU ESCONDITE</span></div><div class="reticle" aria-hidden="true"></div>
+<section class="location"><div class="eyebrow" id="eyebrow">LAS LUCES SIGUEN ENCENDIDAS</div><h1 id="sceneTitle">El último<br><em>escondite.</em></h1><p id="sceneDescription">Todo parece en su sitio.<br>Salvo la sensación de estar a salvo.</p></section>
+<div class="action-dock"><button class="action" id="interact"><kbd>E</kbd><div><span id="actionLabel">Entrar en la taquilla</span><small id="actionSubtitle">Un momento fuera de su vista.</small></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12h15m-6-6 6 6-6 6"/></svg><i class="action-progress" id="progress"></i></button><div class="action-hint"><kbd>ARRASTRA</kbd> PARA MIRAR · <kbd>H</kbd> OCULTA LA INTERFAZ</div></div>
+<details class="panel" id="visualPanel" open><summary>La atmósfera <span>＋</span></summary><div class="panel-body"><div class="preset-tabs" role="group" aria-label="Tratamiento visual"><button id="basePreset" data-preset="base" aria-pressed="false">Base</button><button id="cinematicPreset" data-preset="cinematic" aria-pressed="true">Cinemático</button></div><label class="setting" for="grainToggle">Textura de película<input type="checkbox" class="switch" id="grainToggle" checked></label><label class="setting" for="particlesToggle">Polvo en suspensión<input type="checkbox" class="switch" id="particlesToggle" checked></label><label class="setting" for="motionToggle">Movimiento reducido<input type="checkbox" class="switch" id="motionToggle"></label><div class="slider-setting"><div><label for="exposure">Luz de la escena</label><output id="exposureValue" for="exposure">100 %</output></div><input id="exposure" type="range" min="65" max="145" value="100" step="5"></div><button class="resetbtn" id="resetView">↺ RECUPERAR ENCUADRE</button></div></details>
+<footer class="bottom-meta"><span><a class="sn-studio-link" href="https://rubensteamgames.es" target="_blank" rel="noopener noreferrer">Ruben’s Team Games ↗︎</a><br>ESCENA INTERACTIVA / 02</span><span>ANIMACIÓN GUIADA · SIN ENEMIGOS</span></footer><div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+<div id="loading"><div><h2>Sweet Paradise</h2><p>PREPARANDO EL VESTUARIO</p></div></div>
+<div id="error" role="alert"><div><h2>La escena no pudo abrirse.</h2><p id="errorMessage">Activa la aceleración gráfica del navegador y vuelve a abrir este archivo. Esta escena necesita WebGL.</p><a href="./01_menu_y_interfaces.html">Volver al menú</a></div></div>
+<script src="assets/vendor/three.min.js"></script>
+<script src="assets/js/graphics.js"></script>
+</body>
+</html>

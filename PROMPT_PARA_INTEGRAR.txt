@@ -1,0 +1,17 @@
+Integra estas referencias en mi proyecto existente de HELLO KITTY: SWEET NIGHTMARE:
+
+1. 01_menu_y_interfaces.html: dirección visual, menú, opciones, pausa, inventario y HUD.
+2. 02_graficos_y_taquillas.html: escena 3D, iluminación, materiales, ambiente y secuencia de taquilla.
+3. 03_visor_modelos.html y models/: revisión y recursos GLB de los personajes.
+
+Lee INTEGRACION.md, los HTML y sus CSS/JavaScript del ZIP modular. Ejecuta las referencias e inspecciona el proyecto actual. Identifica sus versiones y sistemas y conserva su arquitectura viable, progreso, controles y mecánicas.
+
+Traslada colores, tipografía, espaciado, estados y transiciones a componentes reutilizables. Conecta las acciones del menú con la partida, guardados, audio y ajustes reales. Alimenta el HUD con datos auténticos. Usa los eventos documentados para separar presentación y lógica.
+
+Extrae la configuración visual y la secuencia de taquilla. Conecta manos, bisagra y cámara con el controlador, las colisiones y la percepción enemiga existentes. Comprueba espacio disponible, interrupciones y retorno de controles. Conserva movimiento reducido y tiempos jugables.
+
+Para los siete personajes solicitados, utiliza los GLB realmente incluidos y consulta su manifiesto. Conserva su identidad visual, siluetas y proporciones. Lee sus clips con GLTFLoader y AnimationMixer y conéctalos a los estados del juego. Sus rigs son propios: revisa las deformaciones y adapta cualquier animación externa antes de aplicarla.
+
+La copia de Three.js incluida permite abrir la referencia sin instalación. En el proyecto utiliza su versión instalada y una sola instancia del motor. Conserva créditos y licencias. No importes la demo entera como un segundo juego ni sustituyas la navegación por teletransportes.
+
+Verifica navegación por teclado, ajustes, pausa, partidas reales, entrada y salida de taquilla, salida bloqueada y animaciones de personajes. Revisa aspecto, consola y rendimiento. Entrega los cambios implementados, capturas reales y una lista precisa de lo comprobado y de los límites pendientes.

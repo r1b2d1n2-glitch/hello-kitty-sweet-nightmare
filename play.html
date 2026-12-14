@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#070609">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Cruza las puertas de Sweet Paradise. Una introducción de terror de Ruben’s Team Games y una experiencia interactiva de Sweet Nightmare.">
+  <title>Entrar en Sweet Paradise · Sweet Nightmare</title>
+  <link rel="icon" href="assets/images/rubens-team-games.webp" type="image/webp">
+  <link rel="stylesheet" href="assets/css/intro.css">
+  <script src="assets/js/intro.js" defer></script>
+</head>
+<body data-state="consent" data-phase="waiting">
+  <a class="skip-link" href="#entry-title">Ir al contenido</a>
+  <header class="shell-header">
+    <a class="studio-link" href="https://rubensteamgames.es" target="_blank" rel="noopener noreferrer" aria-label="Ruben’s Team Games, abrir web del estudio">
+      <img src="assets/images/rubens-team-games.webp" alt="" width="40" height="40">
+      <span>Ruben’s <b>Team Games</b></span>
+    </a>
+    <div class="shell-status" aria-hidden="true"><i></i><span id="shell-label">SWEET PARADISE · CINTA 01</span></div>
+    <nav class="shell-controls" aria-label="Controles de la experiencia">
+      <a class="shell-control site-link" href="./index.html" aria-label="Volver a la web del proyecto"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg><span>Web</span></a>
+      <button class="shell-control" id="menu-button" type="button" hidden><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menú</span></button>
+      <button class="shell-control" id="replay-button" type="button" hidden title="Repetir la introducción"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10a8 8 0 1 1 0 5M4 4v6h6"/></svg><span>Intro</span></button>
+      <button class="shell-control sound-control" id="sound-button" type="button" aria-pressed="false" aria-label="Activar sonido" title="Activar sonido">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m11 5-6 4H2v6h3l6 4Z"/><path class="sound-off" d="m16 9 6 6m-6 0 6-6"/><path class="sound-on" d="M15 8c3 2 3 6 0 8m3-11c5 4 5 10 0 14"/></svg><span id="sound-label">Sin sonido</span>
+      </button>
+      <button class="skip-button" id="skip-intro" type="button"><span>Saltar intro</span><kbd>Esc</kbd></button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="cinema" id="cinema">
+      <div class="room" aria-hidden="true">
+        <svg class="room-perspective" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="wall-shade"><stop stop-color="#05060a"/><stop offset="1" stop-color="#291b22"/></linearGradient>
+            <linearGradient id="far-wall" x2="0" y2="1"><stop stop-color="#20131b"/><stop offset=".7" stop-color="#0c0a0f"/><stop offset="1" stop-color="#170d12"/></linearGradient>
+            <radialGradient id="red-glow"><stop stop-color="#be3d54" stop-opacity=".37"/><stop offset="1" stop-color="#be3d54" stop-opacity="0"/></radialGradient>
+            <linearGradient id="floor-shade" x2="0" y2="1"><stop stop-color="#1a1018"/><stop offset="1" stop-color="#030407"/></linearGradient>
+            <pattern id="tile-grid" width="62" height="58" patternUnits="userSpaceOnUse"><path d="M0 0h62v58H0Z" fill="none" stroke="#82737a" stroke-opacity=".06"/></pattern>
+          </defs>
+          <rect width="1600" height="1000" fill="#07060b"/>
+          <path d="M0 0 465 205v570L0 1000Z" fill="url(#wall-shade)"/>
+          <path d="m1600 0-465 205v570l465 225Z" fill="#100c13"/>
+          <path d="M465 205h670v570H465Z" fill="url(#far-wall)"/>
+          <path d="M465 205h670v570H465Z" fill="url(#tile-grid)"/>
+          <path d="M0 1000 465 775h670l465 225Z" fill="url(#floor-shade)"/>
+          <g stroke="#bf6d7f" stroke-opacity=".09" fill="none">
+            <path d="M0 886h1600M0 948h1600M290 823h1020M505 1000l104-225M1095 1000 991 775M800 775v225M62 1000l421-225M1538 1000l-421-225"/>
+            <path d="m0 255 465 101m0 147L0 471m0 212 465-32m0-118L0 521M0 100l465 170"/>
+            <path d="m1600 255-465 101m0 147 465-32m0 212-465-32m0-118 465-12m0-421-465 170"/>
+          </g>
+          <g stroke="#7c6677" fill="none" stroke-opacity=".12"><path d="M465 205v570m670-570v570M0 0l465 205M1600 0l-465 205M0 1000l465-225m670 0 465 225"/></g>
+          <ellipse cx="800" cy="345" rx="360" ry="390" fill="url(#red-glow)"/>
+          <path d="M680 197h240v14H680Z" fill="#301e29"/>
+          <path class="tube-light" d="M691 201h218v4H691Z" fill="#b1748b"/>
+          <path d="M490 252h38v212h-38Z" fill="#0c0a10" stroke="#48323e" stroke-opacity=".35"/>
+          <path d="M496 261h26v14h-26Z" fill="#765254" opacity=".17"/>
+          <path d="m1162 215 26 0 0 495 36 0" fill="none" stroke="#2b242e" stroke-width="9"/>
+          <path d="m1191 209 23 0 0 508 35 0" fill="none" stroke="#1c1821" stroke-width="5"/>
+        </svg>
+        <div class="room-glow"></div>
+        <div class="closet">
+          <div class="locker side-locker left-locker"><span class="locker-no">06</span><i class="vents"></i><i class="handle"></i><i class="lower-vents"></i></div>
+          <div class="main-locker">
+            <div class="locker-interior">
+              <svg class="inside-figure" viewBox="0 0 360 640" aria-hidden="true">
+                <path d="m72 115-8-83 70 40q48-12 94 0l70-48-4 90q40 27 42 94 0 93-153 113C54 310 23 276 21 216q-2-72 51-101Z" fill="#46333e"/>
+                <path d="M100 306q-50 47-61 126l-3 144 47 5 24-114-7 173h174l-8-173 26 114 47-5-3-144q-11-79-61-126Z" fill="#20121b"/>
+                <path d="M103 304q80 37 158 0l-25 46-54-13-54 15Z" fill="#775163" opacity=".35"/>
+                <ellipse cx="105" cy="196" rx="16" ry="23" fill="#030408"/><ellipse cx="258" cy="196" rx="16" ry="23" fill="#030408"/>
+                <ellipse cx="182" cy="235" rx="11" ry="7" fill="#796145"/>
+                <g stroke="#030408" stroke-width="6" stroke-linecap="round"><path d="m38 197-34-8m33 35-31 6m37 18-31 17m303-68 34-8m-33 35 31 6m-37 18 31 17"/></g>
+                <path d="M264 90q-41-55-56-24-9 19 6 28-14 28 8 34 22-4 43-25m15-13q36-46 54-22 16 15-1 29 11 26-9 30-23-4-44-24" fill="#6c2036"/><ellipse cx="273" cy="101" rx="13" ry="20" fill="#7f2c42"/>
+                <circle class="eye-light" cx="102" cy="194" r="3" fill="#d5b9c9"/><circle class="eye-light" cx="255" cy="194" r="3" fill="#d5b9c9"/>
+              </svg>
+            </div>
+            <div class="locker hero-locker"><span class="locker-no">07</span><i class="vents"></i><i class="handle"></i><i class="lower-vents"></i><span class="scratched-note">no mires</span><div class="locker-light"></div></div>
+          </div>
+          <div class="locker side-locker right-locker"><span class="locker-no">08</span><i class="vents"></i><i class="handle"></i><i class="lower-vents"></i></div>
+        </div>
+        <div class="floor-reflection"></div>
+        <div class="haze haze-one"></div><div class="haze haze-two"></div>
+      </div>
+      <canvas class="dust" id="dust" aria-hidden="true"></canvas>
+      <div class="film-grain" aria-hidden="true"></div><div class="scanlines" aria-hidden="true"></div><div class="film-vignette" aria-hidden="true"></div>
+
+      <section class="entry" id="entry" aria-labelledby="entry-title">
+        <div class="entry-copy">
+          <div class="eyebrow"><span class="tiny-rule"></span>LA ÚLTIMA NOCHE EN SWEET PARADISE</div>
+          <h1 id="entry-title" tabindex="-1">Hay algo<br>al otro <em>lado.</em></h1>
+          <p>El parque cerró hace años.<br>Alguien olvidó apagar las luces.</p>
+          <div class="entry-actions">
+            <button type="button" class="enter-button" id="enter-sound"><span>Entrar con sonido</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button>
+            <button type="button" class="quiet-button" id="enter-quiet">Entrar sin sonido <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></button>
+          </div>
+          <label class="motion-control"><input type="checkbox" id="motion-toggle"><span class="check-box" aria-hidden="true"></span><span>Reducir movimiento</span></label>
+          <div class="entry-footnote"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 13H2v7h4v-7Zm16 0h2v7h-4v-7Z"/></svg><span>Con auriculares, cada ruido está más cerca.</span></div>
+        </div>
+        <div class="door-number" aria-hidden="true"><span>VESTUARIO</span><strong>07</strong><i>NO ESTÁS SOLO.</i></div>
+        <footer class="entry-bottom"><span id="entry-duration">INTRODUCCIÓN DE TERROR · 14 SEGUNDOS</span><span>PUEDES SALTARLA EN CUALQUIER MOMENTO</span></footer>
+      </section>
+
+      <div class="sequence" id="sequence" aria-hidden="true">
+        <div class="signature">
+          <span class="signature-overline">UNA PRODUCCIÓN DE</span>
+          <div class="logo-projection">
+            <img class="studio-logo" src="assets/images/rubens-team-games.webp" alt="" width="300" height="300">
+            <img class="logo-slice slice-one" src="assets/images/rubens-team-games.webp" alt="" width="300" height="300">
+            <img class="logo-slice slice-two" src="assets/images/rubens-team-games.webp" alt="" width="300" height="300">
+          </div>
+          <span class="signature-name">RUBEN’S TEAM GAMES</span>
+          <span class="signature-caption">RECUERDA DÓNDE ESTÁ LA SALIDA.</span>
+        </div>
+        <div class="tape-meta"><span>SP / CINTA 01</span><span id="tape-time">00:00:00</span></div>
+        <div class="cinematic-caption"><p id="cinematic-caption"></p><span id="caption-sub"></span></div>
+        <div class="presence" aria-hidden="true">
+          <svg viewBox="0 0 800 720" preserveAspectRatio="xMidYMid meet">
+            <defs><radialGradient id="presence-light" cx=".4" cy=".35"><stop stop-color="#bb9ca6"/><stop offset=".52" stop-color="#5e414e"/><stop offset="1" stop-color="#140d15"/></radialGradient><linearGradient id="presence-bow"><stop stop-color="#b33b5b"/><stop offset="1" stop-color="#3f1128"/></linearGradient></defs>
+            <path d="m166 225-19-151q62-8 152 66 103-22 183 0 77-82 140-73l-19 165q57 68 20 176-31 114-243 133-213-5-267-114-43-96 53-202Z" fill="url(#presence-light)"/>
+            <ellipse cx="250" cy="323" rx="30" ry="43" fill="#06030a" transform="rotate(-8 250 323)"/><ellipse cx="505" cy="324" rx="29" ry="43" fill="#06030a" transform="rotate(7 505 324)"/>
+            <ellipse cx="379" cy="391" rx="24" ry="15" fill="#8b6a51"/>
+            <g stroke="#11070f" stroke-width="10" stroke-linecap="round"><path d="m152 325-85-16m81 54-91 3m105 35-81 29m520-101 87-22m-80 62 93 3m-105 34 84 29"/></g>
+            <path d="m223 365 3 47-13 59m305-100-8 45 13 40" fill="none" stroke="#20121b" stroke-width="4" opacity=".7"/>
+            <g transform="rotate(12 557 204)"><path d="M540 182q-91-102-113-47-24 28 3 56-16 45 29 57 43-3 81-38m31-30q85-102 111-47 34 28 7 62 18 48-27 56-44-4-91-41" fill="url(#presence-bow)" stroke="#2c0f20" stroke-width="5"/><ellipse cx="556" cy="200" rx="28" ry="40" fill="url(#presence-bow)"/></g>
+            <path d="M265 521q-84 55-106 199h460q-21-146-114-199-113 45-240 0Z" fill="#27111f"/>
+            <circle cx="243" cy="320" r="4" fill="#e2d0c8"/><circle cx="497" cy="322" r="4" fill="#a16f86"/>
+          </svg>
+        </div>
+        <div class="sequence-title"><span>HELLO KITTY</span><h2>Sweet<br><em>Nightmare</em></h2><i></i><p>TE ESTABA ESPERANDO.</p></div>
+        <div class="intro-progress"><i id="intro-progress"></i></div>
+      </div>
+    </div>
+
+    <section class="game-host" id="game-host" aria-label="Experiencia interactiva de Sweet Nightmare" hidden>
+      <iframe id="game-frame" title="Sweet Nightmare: menú y demo interactiva" allow="fullscreen" allowfullscreen></iframe>
+    </section>
+    <div class="scene-transition" id="scene-transition" hidden aria-live="polite" role="status">
+      <div><span class="loading-eyebrow">SWEET PARADISE</span><h2 id="loading-title">Al otro lado.</h2><div class="loading-line"><i></i></div><p id="loading-copy">Abriendo el menú de la experiencia…</p><button class="retry-button" id="retry-button" type="button" hidden>Volver a intentarlo</button></div>
+    </div>
+    <p class="sr-only" role="status" aria-live="polite" id="announcement"></p>
+    <noscript><div class="no-script"><h1>Sweet Nightmare</h1><p>Activa JavaScript para ver la introducción y abrir la experiencia interactiva.</p><a href="./01_menu_y_interfaces.html">Abrir el menú directamente</a><a href="./index.html">Volver a la web</a></div></noscript>
+  </main>
+</body>
+</html>

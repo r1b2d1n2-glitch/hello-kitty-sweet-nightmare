@@ -1,0 +1,22 @@
+# Resultado generado; se publica como artefacto de GitHub Pages.
+_site/
+Hello_Kitty_Kit_de_Integracion.zip
+MANIFEST.json
+
+# Dependencias, cachés y resultados de pruebas locales.
+node_modules/
+__pycache__/
+*.py[cod]
+.playwright/
+test-results/
+playwright-report/
+
+# Archivos temporales del editor y copias de Blender.
+*.blend1
+*.blend2
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.*

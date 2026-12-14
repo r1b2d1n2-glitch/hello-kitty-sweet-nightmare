@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d16">
+<meta name="robots" content="noindex">
+<title>Una salida equivocada · Sweet Nightmare</title>
+<style>
+:root{color-scheme:dark;font-family:Arial,Helvetica,sans-serif;background:#100d16;color:#eee4dc}*{box-sizing:border-box}body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:radial-gradient(ellipse at 70% 20%,#48233865,transparent 58%)}header,footer{padding:30px 6vw;display:flex;justify-content:space-between;align-items:center;gap:24px;font-size:10px;letter-spacing:.13em}header a,footer a{color:#d9bd98;text-decoration:none}header span{color:#a68d9c;font-size:9px}main{flex:1;display:grid;place-items:center;padding:35px 24px;text-align:center;position:relative;overflow:hidden}.echo{position:absolute;font:clamp(170px,35vw,470px)/1 Georgia,serif;color:#b24c7311;letter-spacing:-.08em;transform:translateY(-28px);user-select:none;pointer-events:none;animation:drift 9s ease-in-out infinite alternate}.message{position:relative;max-width:680px}.eyebrow{font-size:10px;letter-spacing:.32em;color:#d599ac;margin:0 0 25px}h1{font:400 clamp(38px,6.5vw,78px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:0 0 27px}h1 em{color:#e6b4c6;font-weight:400}.description{font-size:13px;line-height:1.9;color:#b7a5b1;max-width:390px;margin:0 auto 34px}.button{display:inline-flex;align-items:center;justify-content:center;gap:32px;min-height:52px;padding:15px 26px;background:#e8c1d0;color:#291c2b;text-decoration:none;font-size:11px;letter-spacing:.1em;transition:background .2s,transform .2s}.button:hover{background:#f8dee8;transform:translateY(-2px)}a:focus-visible{outline:2px solid #f4cba3;outline-offset:6px}footer{color:#8e7c8a;font-size:8px;line-height:1.7;border-top:1px solid #b696a51c}.line{height:1px;width:40px;margin:25px auto 0;background:#b4768e6e}@keyframes drift{to{transform:translateY(-12px)}}@media(max-width:500px){header,footer{padding:24px;align-items:flex-start}header span{max-width:100px;text-align:right;font-size:8px}.description{font-size:12px}footer{gap:20px}}@media(prefers-reduced-motion:reduce){.echo{animation:none}.button{transition:none}}
+</style>
+</head>
+<body>
+<header><a href="https://rubensteamgames.es">Ruben’s Team Games ↗︎</a><span>SWEET NIGHTMARE</span></header>
+<main><div class="echo" aria-hidden="true">404</div><div class="message"><p class="eyebrow">FUERA DEL RECORRIDO / 404</p><h1>Esta puerta<br><em>no lleva a ningún sitio.</em></h1><p class="description">La página que buscabas no está aquí.<br>Vuelve a la entrada. Todavía puedes hacerlo.</p><a class="button" id="home" href="index.html">VOLVER A LA ENTRADA <span aria-hidden="true">↗</span></a><div class="line" aria-hidden="true"></div></div></main>
+<footer><span>Un proyecto de fans gratuito y no oficial.</span><span>LAS LUCES SIGUEN ENCENDIDAS.</span></footer>
+<script>
+const prefix = '/hello-kitty-sweet-nightmare/';
+document.getElementById('home').href = location.pathname.startsWith(prefix) ? prefix : '/';
+</script>
+</body>
+</html>

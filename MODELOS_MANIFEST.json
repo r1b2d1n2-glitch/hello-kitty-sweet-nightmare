@@ -1,0 +1,270 @@
+{
+  "title": "Sweet Nightmare – Character Models",
+  "format": "glTF 2.0 binary",
+  "generator": "Blender 4.3.2 / build_characters.py",
+  "up_axis": "Y",
+  "forward_axis": "+Z",
+  "units": "meters",
+  "source": "Fan-made 3D interpretations of official 2D designs; not official models or exact replicas.",
+  "characters": [
+    {
+      "id": "hello_kitty",
+      "name": "Hello Kitty",
+      "file": "models/hello_kitty.glb",
+      "bytes": 2570292,
+      "triangles": 71592,
+      "lod": {
+        "file": "models/lod/hello_kitty_lod.glb",
+        "bytes": 1041924,
+        "triangles": 28000
+      },
+      "material_count": 5,
+      "skin_count": 1,
+      "joints": 10,
+      "dimensions_m": {
+        "width": 1.2331,
+        "height": 1.5,
+        "depth": 0.7244
+      },
+      "animations": [
+        {
+          "name": "Idle",
+          "duration_seconds": 3.0416666666666665,
+          "channels": 30
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0416666666666667,
+          "channels": 30
+        },
+        {
+          "name": "LookAround",
+          "duration_seconds": 4.041666666666667,
+          "channels": 30
+        }
+      ]
+    },
+    {
+      "id": "my_melody",
+      "name": "My Melody",
+      "file": "models/my_melody.glb",
+      "bytes": 1373132,
+      "triangles": 38916,
+      "lod": {
+        "file": "models/lod/my_melody_lod.glb",
+        "bytes": 980324,
+        "triangles": 28000
+      },
+      "material_count": 6,
+      "skin_count": 1,
+      "joints": 10,
+      "dimensions_m": {
+        "width": 1.0321,
+        "height": 1.5,
+        "depth": 0.5539
+      },
+      "animations": [
+        {
+          "name": "Idle",
+          "duration_seconds": 3.0416666666666665,
+          "channels": 30
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0416666666666667,
+          "channels": 30
+        },
+        {
+          "name": "LookAround",
+          "duration_seconds": 4.041666666666667,
+          "channels": 30
+        }
+      ]
+    },
+    {
+      "id": "kuromi",
+      "name": "Kuromi",
+      "file": "models/kuromi.glb",
+      "bytes": 1653332,
+      "triangles": 46580,
+      "lod": {
+        "file": "models/lod/kuromi_lod.glb",
+        "bytes": 993340,
+        "triangles": 28000
+      },
+      "material_count": 4,
+      "skin_count": 1,
+      "joints": 10,
+      "dimensions_m": {
+        "width": 1.1173,
+        "height": 1.5,
+        "depth": 0.6102
+      },
+      "animations": [
+        {
+          "name": "Idle",
+          "duration_seconds": 3.0416666666666665,
+          "channels": 30
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0416666666666667,
+          "channels": 30
+        },
+        {
+          "name": "LookAround",
+          "duration_seconds": 4.041666666666667,
+          "channels": 30
+        }
+      ]
+    },
+    {
+      "id": "cinnamoroll",
+      "name": "Cinnamoroll",
+      "file": "models/cinnamoroll.glb",
+      "bytes": 1371984,
+      "triangles": 39016,
+      "lod": {
+        "file": "models/lod/cinnamoroll_lod.glb",
+        "bytes": 974840,
+        "triangles": 28000
+      },
+      "material_count": 4,
+      "skin_count": 1,
+      "joints": 10,
+      "dimensions_m": {
+        "width": 2.7556,
+        "height": 1.35,
+        "depth": 0.7965
+      },
+      "animations": [
+        {
+          "name": "Idle",
+          "duration_seconds": 3.0416666666666665,
+          "channels": 30
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0416666666666667,
+          "channels": 30
+        },
+        {
+          "name": "LookAround",
+          "duration_seconds": 4.041666666666667,
+          "channels": 30
+        }
+      ]
+    },
+    {
+      "id": "pompompurin",
+      "name": "Pompompurin",
+      "file": "models/pompompurin.glb",
+      "bytes": 1518756,
+      "triangles": 43504,
+      "lod": {
+        "file": "models/lod/pompompurin_lod.glb",
+        "bytes": 978004,
+        "triangles": 28000
+      },
+      "material_count": 3,
+      "skin_count": 1,
+      "joints": 10,
+      "dimensions_m": {
+        "width": 1.3495,
+        "height": 1.5,
+        "depth": 0.8127
+      },
+      "animations": [
+        {
+          "name": "Idle",
+          "duration_seconds": 3.0416666666666665,
+          "channels": 30
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0416666666666667,
+          "channels": 30
+        },
+        {
+          "name": "LookAround",
+          "duration_seconds": 4.041666666666667,
+          "channels": 30
+        }
+      ]
+    },
+    {
+      "id": "badtz_maru",
+      "name": "Badtz-Maru",
+      "file": "models/badtz_maru.glb",
+      "bytes": 1614536,
+      "triangles": 47718,
+      "lod": {
+        "file": "models/lod/badtz_maru_lod.glb",
+        "bytes": 959632,
+        "triangles": 28000
+      },
+      "material_count": 4,
+      "skin_count": 1,
+      "joints": 10,
+      "dimensions_m": {
+        "width": 0.8241,
+        "height": 1.5,
+        "depth": 0.7932
+      },
+      "animations": [
+        {
+          "name": "Idle",
+          "duration_seconds": 3.0416666666666665,
+          "channels": 30
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0416666666666667,
+          "channels": 30
+        },
+        {
+          "name": "LookAround",
+          "duration_seconds": 4.041666666666667,
+          "channels": 30
+        }
+      ]
+    },
+    {
+      "id": "keroppi",
+      "name": "Keroppi",
+      "file": "models/keroppi.glb",
+      "bytes": 1771156,
+      "triangles": 48528,
+      "lod": {
+        "file": "models/lod/keroppi_lod.glb",
+        "bytes": 1015488,
+        "triangles": 28000
+      },
+      "material_count": 5,
+      "skin_count": 1,
+      "joints": 10,
+      "dimensions_m": {
+        "width": 1.0204,
+        "height": 1.5,
+        "depth": 0.5904
+      },
+      "animations": [
+        {
+          "name": "Idle",
+          "duration_seconds": 3.0416666666666665,
+          "channels": 30
+        },
+        {
+          "name": "Walk",
+          "duration_seconds": 1.0416666666666667,
+          "channels": 30
+        },
+        {
+          "name": "LookAround",
+          "duration_seconds": 4.041666666666667,
+          "channels": 30
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a080c">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Entra en Sweet Paradise. Una experiencia de terror de Hello Kitty en desarrollo, con apertura cinematográfica, una escena 3D interactiva y siete personajes para explorar. Un proyecto de Ruben’s Team Games.">
+  <meta property="og:title" content="Hello Kitty: Sweet Nightmare">
+  <meta property="og:description" content="El parque cerró. La música, no. Entra en la experiencia de Ruben’s Team Games.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://r1b2d1n2-glitch.github.io/hello-kitty-sweet-nightmare/assets/images/portada-sweet-paradise.png">
+  <title>Hello Kitty: Sweet Nightmare — Ruben’s Team Games</title>
+  <link rel="icon" type="image/webp" href="assets/images/rubens-team-games.webp">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="film-texture" aria-hidden="true"></div>
+  <div class="page-transition" id="page-transition" aria-hidden="true"><span></span><span></span><span></span><div class="transition-mark"><img src="assets/images/rubens-team-games.webp" alt="" width="84" height="84"></div></div>
+  <svg class="svg-definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol><symbol id="diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol><symbol id="bow" viewBox="0 0 44 30"><path d="M18 10C4-3 0 5 5 16s12 9 14 2m7-8C40-3 44 5 39 16s-12 9-14 2"/><ellipse cx="22" cy="15" rx="5" ry="7"/></symbol></svg>
+
+  <header class="site-header" id="site-header">
+    <a class="studio-brand" href="https://rubensteamgames.es" target="_blank" rel="noopener noreferrer" aria-label="Ruben’s Team Games — visitar la web del estudio">
+      <img src="assets/images/rubens-team-games.webp" alt="" width="44" height="44">
+      <span>Ruben’s <b>Team Games</b></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a href="#el-parque"><span>01</span> El parque</a>
+      <a href="#experiencia"><span>02</span> La experiencia</a>
+      <a href="#archivo"><span>03</span> El archivo</a>
+    </nav>
+    <div class="header-actions">
+      <button class="motion-control" id="motion-control" type="button" aria-pressed="true" aria-label="Desactivar los efectos de movimiento" title="Desactivar los efectos de movimiento"><span class="motion-orbit" aria-hidden="true"><i></i><i></i><i></i></span><span class="motion-text">Efectos <b id="motion-label">on</b></span></button>
+      <a class="header-play" href="play.html">Abrir juego <svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir navegación" aria-controls="mobile-menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+  </header>
+
+  <dialog class="mobile-menu" id="mobile-menu" aria-label="Navegación">
+    <div class="mobile-menu-top"><a class="studio-brand" href="https://rubensteamgames.es" target="_blank" rel="noopener noreferrer"><img src="assets/images/rubens-team-games.webp" alt="" width="44" height="44"><span>Ruben’s <b>Team Games</b></span></a><button type="button" id="menu-close" class="menu-close" aria-label="Cerrar navegación">×</button></div>
+    <nav aria-label="Navegación móvil"><a href="#el-parque"><small>01</small> El parque <span>↗</span></a><a href="#experiencia"><small>02</small> La experiencia <span>↗</span></a><a href="#archivo"><small>03</small> El archivo <span>↗</span></a><a href="play.html" class="mobile-enter"><small>04</small> Entrar al parque <span>↗</span></a></nav>
+    <p>SWEET PARADISE<br><span>Un lugar para quedarse.</span></p>
+  </dialog>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" id="hero-art" aria-hidden="true"><img src="assets/images/portada-sweet-paradise.png" width="1672" height="941" alt="" fetchpriority="high"><div class="hero-art-shade"></div></div>
+      <div class="hero-ambience" aria-hidden="true"><div class="fog fog-one"></div><div class="fog fog-two"></div><div class="pointer-light" id="pointer-light"></div><canvas id="motes"></canvas></div>
+      <div class="hero-topline enter-item"><span class="live-dot"></span> SWEET PARADISE <i></i><span class="hero-topline-end">EL PARQUE SIGUE DESPIERTO</span></div>
+      <div class="hero-content">
+        <div class="game-label enter-item"><svg aria-hidden="true"><use href="#bow"/></svg><span>HELLO KITTY</span><i></i></div>
+        <h1 id="hero-title"><span class="title-line"><span>Sweet</span></span><span class="title-line title-second"><span><em>Nightmare</em><b>.</b></span></span></h1>
+        <p class="hero-copy enter-item">Donde todos sonríen.<br>Incluso cuando no hay nadie.</p>
+        <div class="hero-actions enter-item"><a class="button button-primary magnetic" href="play.html"><span>Entrar al parque</span><svg aria-hidden="true"><use href="#arrow"/></svg></a><a class="text-link" href="#el-parque">Antes de entrar <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <div class="hero-record enter-item" aria-hidden="true"><span class="record-cross">＋</span><div><span>CINTA RECUPERADA</span><strong>SP—0007</strong></div><i class="record-dot"></i><span class="record-time">00:07:13</span></div>
+      <div class="hero-bottom enter-item"><p><span class="status-dot"></span> Experiencia interactiva <span class="meta-separator">/</span> En desarrollo</p><a class="scroll-hint" href="#el-parque"><span>BAJA LA VOZ. SIGUE BAJANDO.</span><i aria-hidden="true"><b></b></i></a></div>
+      <div class="hero-border" aria-hidden="true"></div>
+    </section>
+
+    <section class="story section-shell" id="el-parque" aria-labelledby="story-title">
+      <div class="section-meta reveal"><span><i>01</i> EL PARQUE</span><span>SWEET PARADISE / DESPUÉS DEL CIERRE</span></div>
+      <div class="story-grid">
+        <div class="story-heading"><p class="eyebrow reveal">BIENVENIDO DE NUEVO</p><h2 id="story-title" class="reveal">El parque cerró.<br>La música, <em>no.</em></h2><div class="story-scribble reveal" aria-hidden="true">no vuelvas la vista<span></span></div></div>
+        <div class="story-copy reveal"><svg class="story-bow" aria-hidden="true"><use href="#bow"/></svg><p>Recuerdas los colores.<br>Recuerdas las canciones.<br>Y esas caras que siempre<br>parecían alegrarse de verte.</p><p class="story-muted">Ahora solo queda una pregunta:<br><span>¿siguen siendo las mismas?</span></p><div class="story-rule"></div><p class="story-note">Un universo de terror inspirado en Hello Kitty. Atmósfera, silencio y una dulzura que empieza a resultar inquietante.</p></div>
+      </div>
+      <div class="whisper-line" aria-hidden="true"><div><span>TE ESTÁBAMOS ESPERANDO</span><svg><use href="#bow"/></svg><span>TE ESTÁBAMOS ESPERANDO</span><svg><use href="#bow"/></svg><span>TE ESTÁBAMOS ESPERANDO</span><svg><use href="#bow"/></svg><span>TE ESTÁBAMOS ESPERANDO</span><svg><use href="#bow"/></svg></div></div>
+    </section>
+
+    <section class="experience section-shell" id="experiencia" aria-labelledby="experience-title">
+      <div class="section-meta reveal"><span><i>02</i> LA EXPERIENCIA</span><span>YA PUEDES CRUZAR LA PUERTA</span></div>
+      <div class="experience-heading"><h2 id="experience-title" class="reveal">El miedo empieza<br><em>antes de jugar.</em></h2><p class="section-intro reveal">Abre la experiencia y deja que el parque se presente. Después, entra en el menú y prueba la escena del vestuario.</p></div>
+      <a href="play.html" class="cinema-entry reveal" aria-label="Ver la introducción de terror y abrir la experiencia">
+        <div class="cinema-grain" aria-hidden="true"></div><div class="cinema-light" aria-hidden="true"></div><span class="cinema-corner top-left" aria-hidden="true"></span><span class="cinema-corner top-right" aria-hidden="true"></span><span class="cinema-corner bottom-left" aria-hidden="true"></span><span class="cinema-corner bottom-right" aria-hidden="true"></span>
+        <div class="cinema-top"><span>RUBEN’S TEAM GAMES PRESENTA</span><span class="cinema-tape" aria-hidden="true"><i></i> CINTA 00</span></div>
+        <div class="cinema-brand"><img src="assets/images/rubens-team-games.webp" width="148" height="148" alt="Emblema pixelado de Ruben’s Team Games"><span>UNA ÚLTIMA FUNCIÓN.</span></div>
+        <div class="cinema-bottom"><div><small>SECUENCIA DE APERTURA</small><strong>No estás solo.</strong></div><span class="round-play"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 9 6-9 6V6Z"/></svg><span class="sr-only">Reproducir</span></span><span class="cinema-watch">VER LA INTRO <svg aria-hidden="true"><use href="#diagonal"/></svg></span></div>
+      </a>
+      <div class="experience-footnote reveal"><span>ACTIVA EL SONIDO AL ENTRAR PARA LA EXPERIENCIA COMPLETA</span><span>INTRO SALTABLE · MOVIMIENTO REDUCIDO DISPONIBLE</span></div>
+
+      <div class="locker-feature">
+        <div class="locker-copy"><span class="eyebrow reveal">ZONA DE PERSONAL / VESTUARIO 07</span><h3 class="reveal">Un segundo<br>fuera de<br><em>su vista.</em></h3><p class="reveal">Una puerta de metal. Un haz de luz.<br>El espacio justo para desaparecer.</p><p class="muted reveal">Prueba la animación de entrada y salida de la taquilla, mira a tu alrededor y cambia la iluminación de la escena.</p><a class="underlined-link reveal" href="02_graficos_y_taquillas.html">Entrar en la escena 3D <svg aria-hidden="true"><use href="#diagonal"/></svg></a></div>
+        <figure class="locker-visual reveal"><a href="02_graficos_y_taquillas.html" aria-label="Abrir la demo del vestuario en 3D"><div class="locker-image"><img src="assets/images/vestuario-preview.png" alt="Taquillas rosas del vestuario iluminadas en la oscuridad" loading="lazy" width="1440" height="900"><div class="locker-image-shade"></div><span class="locker-plate" aria-hidden="true">07</span><span class="image-explore"><svg aria-hidden="true"><use href="#diagonal"/></svg></span></div></a><figcaption><span>ESCENA 3D INTERACTIVA</span><span>ANIMACIÓN GUIADA · SIN ENEMIGOS</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="archive section-shell" id="archivo" aria-labelledby="archive-title">
+      <div class="section-meta reveal"><span><i>03</i> EL ARCHIVO</span><span>ALGO QUEDÓ ATRÁS</span></div>
+      <div class="archive-heading"><h2 id="archive-title" class="reveal">Mira un poco<br><em>más de cerca.</em></h2><p class="section-intro reveal">Explora el menú, conoce a los personajes y abre los archivos del proyecto.</p></div>
+      <div class="archive-layout">
+        <div class="archive-links">
+          <a class="archive-row reveal" href="01_menu_y_interfaces.html" data-preview="menu"><span class="archive-number">01</span><div><small>EL UMBRAL</small><h3>El menú</h3><p>Atmósfera, opciones y secretos a la vista.</p></div><svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="archive-row reveal" href="03_visor_modelos.html" data-preview="models"><span class="archive-number">02</span><div><small>CARAS CONOCIDAS</small><h3>Los personajes</h3><p>Siete modelos 3D. Gíralos, anímalos, acércate.</p></div><svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+          <a class="archive-row reveal" href="Hello_Kitty_Kit_de_Integracion.zip" data-preview="kit" data-no-transition download><span class="archive-number">03</span><div><small>DETRÁS DEL TELÓN</small><h3>El kit del proyecto</h3><p>Demos, modelos y guía de integración.</p></div><svg aria-hidden="true"><use href="#diagonal"/></svg></a>
+        </div>
+        <div class="archive-display reveal" aria-hidden="true">
+          <div class="archive-preview is-active" data-preview-image="menu"><img src="assets/images/portada-sweet-paradise.png" alt="" loading="lazy" width="1672" height="941"><div class="preview-vignette"></div><span class="archive-preview-label">EL RECUERDO ES CASI PERFECTO.</span></div>
+          <div class="archive-preview models-preview" data-preview-image="models"><img src="preview_modelos.png" alt="" loading="lazy" width="1920" height="1080"><span class="archive-preview-label">SIETE CARAS. TODAS TE RECUERDAN.</span></div>
+          <div class="archive-preview kit-preview" data-preview-image="kit"><div class="file-stack"><div><span>01</span> MENÚ E INTERFACES <b>.HTML</b></div><div><span>02</span> GRÁFICOS Y TAQUILLAS <b>.HTML</b></div><div><span>03</span> ARCHIVO DE MODELOS <b>.GLB</b></div><div><span>04</span> GUÍA DE INTEGRACIÓN <b>.MD</b></div></div><span class="archive-preview-label">TODO LO QUE NECESITAS PARA CONTINUAR.</span></div>
+          <span class="archive-stamp">ARCHIVO<br><b>SP.07</b></span>
+        </div>
+      </div>
+      <div class="archive-note reveal"><span class="archive-note-symbol" aria-hidden="true">↳</span><p>Este proyecto está en desarrollo. Lo disponible es la presentación, la demo de taquillas y los recursos de personajes; la campaña completa aún no está incluida.</p><a href="https://github.com/r1b2d1n2-glitch/hello-kitty-sweet-nightmare" target="_blank" rel="noopener noreferrer">Ver en GitHub <svg aria-hidden="true"><use href="#diagonal"/></svg></a></div>
+    </section>
+
+    <section class="last-call" aria-labelledby="last-title">
+      <div class="last-halo" aria-hidden="true"></div><div class="last-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="last-content"><svg class="last-bow reveal" aria-hidden="true"><use href="#bow"/></svg><p class="eyebrow reveal">NO HAGAS ESPERAR AL PARQUE</p><h2 id="last-title" class="reveal">La puerta<br><em>sigue abierta.</em></h2><a href="play.html" class="button button-primary magnetic reveal"><span>Entrar al parque</span><svg aria-hidden="true"><use href="#arrow"/></svg></a><p class="last-note reveal">En tu navegador. Sin instalación.</p></div>
+      <div class="last-coordinates" aria-hidden="true"><span>SP / ENTRADA PRINCIPAL</span><span>QUE TENGAS DULCES SUEÑOS.</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <div class="footer-main"><a class="footer-brand" href="https://rubensteamgames.es" target="_blank" rel="noopener noreferrer"><img src="assets/images/rubens-team-games.webp" alt="Emblema de Ruben’s Team Games" width="80" height="80"><span>Ruben’s<br><b>Team Games</b><small>RUBENSTEAMGAMES.ES <span aria-hidden="true">↗</span></small></span></a><div class="footer-caption">Creamos mundos.<br><em>Algunos no quieren que te vayas.</em></div><a class="back-top" href="#contenido" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></div>
+    <div class="footer-bottom"><p>Proyecto fan sin ánimo de lucro. Hello Kitty y los personajes pertenecen a Sanrio.<br>Recreaciones para este proyecto. Sin afiliación oficial con Sanrio.</p><div><a href="https://github.com/r1b2d1n2-glitch/hello-kitty-sweet-nightmare" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="REFERENCIAS.md">Referencias <span aria-hidden="true">↗</span></a><span>SWEET NIGHTMARE / 2026</span></div></div>
+  </footer>
+  <div id="site-status" class="sr-only" role="status" aria-live="polite"></div>
+</body>
+</html>

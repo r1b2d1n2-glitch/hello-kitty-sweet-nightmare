@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e17">
+  <title>Hello Kitty · Sweet Nightmare — Menús e interfaces</title>
+  <link rel="stylesheet" href="assets/css/menu.css">
+<link rel="stylesheet" href="assets/css/demo-nav.css">
+<link rel="icon" type="image/webp" href="assets/images/rubens-team-games.webp">
+<script src="assets/js/demo-nav.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-bow" viewBox="0 0 40 34"><path d="M17 11C10 1 1 1 3 12c-5 10 5 17 14 10m6-11c7-10 16-10 14 1 5 10-5 17-14 10" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="20" cy="17" rx="5" ry="7" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-north" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H4m6-6-6 6 6 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="m11 5-6 4H2v6h3l6 4zm4 3c3 2 3 6 0 8m3-11c5 4 5 10 0 14"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="m11 5-6 4H2v6h3l6 4zm5 4 6 6m-6 0 6-6"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="3"/></symbol>
+  <symbol id="i-lamp" viewBox="0 0 24 24"><path d="m7 3 10 0-1 6-2 3v9h-4v-9L8 9zm1 6h8m-6 6h4"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4zm3 0V6a4 4 0 0 1 8 0v2M8 13h8v4H8z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+</defs></svg>
+
+<main class="app" id="app" data-screen="main">
+  <!-- ORIGINAL VECTOR SCENE. setArtwork(dataURI) can replace this background.
+       The original user-provided cover is embedded in Archive below. -->
+  <div class="scene" aria-hidden="true">
+    <div id="keyart" data-keyart>
+      <svg class="scene-art" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#100e17"/><stop offset=".65" stop-color="#342134"/><stop offset="1" stop-color="#17111e"/></linearGradient>
+          <radialGradient id="moon"><stop stop-color="#d7a1bd" stop-opacity=".35"/><stop offset=".4" stop-color="#9a5c83" stop-opacity=".12"/><stop offset="1" stop-color="#53324d" stop-opacity="0"/></radialGradient>
+          <radialGradient id="face" cx=".3" cy=".24" r=".84"><stop stop-color="#ead2d4"/><stop offset=".52" stop-color="#a994ab"/><stop offset="1" stop-color="#443348"/></radialGradient>
+          <linearGradient id="body" x1="0" x2="1" y1=".2" y2=".8"><stop stop-color="#7b314f"/><stop offset=".48" stop-color="#4e213b"/><stop offset="1" stop-color="#23152b"/></linearGradient>
+          <linearGradient id="bow" x2=".8" y2="1"><stop stop-color="#d56988"/><stop offset=".55" stop-color="#88334f"/><stop offset="1" stop-color="#39192c"/></linearGradient>
+          <linearGradient id="gate" x2="1" y2="1"><stop stop-color="#87546f"/><stop offset=".5" stop-color="#42283e"/><stop offset="1" stop-color="#201627"/></linearGradient>
+          <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#6c3e5b" stop-opacity=".25"/><stop offset="1" stop-color="#100e17"/></linearGradient>
+          <radialGradient id="light"><stop stop-color="#ffd9e7" stop-opacity=".8"/><stop offset=".1" stop-color="#e7a1cb" stop-opacity=".2"/><stop offset="1" stop-color="#e7a1cb" stop-opacity="0"/></radialGradient>
+          <linearGradient id="mist"><stop stop-color="#b494ad" stop-opacity="0"/><stop offset=".5" stop-color="#b494ad" stop-opacity=".08"/><stop offset="1" stop-color="#b494ad" stop-opacity="0"/></linearGradient>
+          <pattern id="raindots" width="127" height="137" patternUnits="userSpaceOnUse"><circle cx="14" cy="23" r="1" fill="#e2b9cf" opacity=".15"/><circle cx="91" cy="80" r=".7" fill="#e2b9cf" opacity=".25"/><path d="m44 113 2-7m66-73 1-4" stroke="#d8afc9" stroke-opacity=".1"/></pattern>
+        </defs>
+        <rect width="1600" height="1000" fill="url(#sky)"/>
+        <ellipse cx="1310" cy="250" rx="410" ry="375" fill="url(#moon)"/>
+        <circle cx="1340" cy="235" r="76" fill="#dbb4d2" opacity=".065"/>
+        <!-- distant ferris wheel -->
+        <g transform="translate(1365 408)" fill="none" stroke="#c491b7" stroke-opacity=".14">
+          <circle r="210" stroke-width="3"/><circle r="195"/><circle r="19" stroke-width="4"/>
+          <path d="M0-209V210M-210 0h420M-148-148l296 296m0-296-296 296M-81-193 81 193M-193-81 193 81M81-193-81 193M193-81-193 81"/>
+          <g stroke-width="2"><path d="M-15-207h30v28h-30zM-161-149h30v28h-30zM131-149h30v28h-30zM-221-3h30v28h-30zM191-3h30v28h-30zM-161 145h30v28h-30zM131 145h30v28h-30zM-15 194h30v28h-30z"/></g>
+          <path d="m0 0-88 330m88-330 88 330" stroke-width="6"/>
+        </g>
+        <!-- buildings, fencing and service path -->
+        <g fill="#191322" stroke="#8c5c7b" stroke-opacity=".12"><path d="M645 620V408h30v-46h38v46h95v-42h37v42h30v212z"/><path d="M620 620h270v39H620z"/><path d="M748 562v-88h44v88z" fill="#3e233b"/></g>
+        <path d="M0 711 993 638 1600 724v276H0Z" fill="url(#ground)"/>
+        <g stroke="#bf8ca5" stroke-opacity=".08"><path d="M993 638 444 1000m549-362 50 362m-50-362 420 362M0 816h1600M0 920h1600M295 749h1170"/></g>
+        <g stroke="#6e485e" stroke-width="4" opacity=".4"><path d="M671 649v-83m34 79v-88m34 85v-96m34 93v-98m34 95v-102m34 101V525M659 570l204-43M1450 645v-80m35 84v-90m35 93v-97m35 101v-99m-120 17 165 17"/></g>
+        <!-- the park's entrance arch -->
+        <g opacity=".6"><path d="M897 693V391q230-181 460 0v302h-40V409q-190-145-380 0v284z" fill="url(#gate)" stroke="#ac7699" stroke-opacity=".2" stroke-width="2"/>
+          <path d="M927 399q199-157 400 0" fill="none" stroke="#e1a7c7" stroke-width="2" opacity=".35"/>
+          <path d="M943 399q186-130 367 0" fill="none" stroke="#16101e" stroke-width="42"/>
+          <text x="1127" y="350" fill="#ddb2ca" opacity=".47" text-anchor="middle" font-size="19" letter-spacing="5" font-family="Georgia,serif">SWEET PARADISE</text>
+          <path d="M957 417q175 90 340 0" fill="none" stroke="#ba8aa2" opacity=".45"/>
+          <path d="m980 431 17 36 16-25m28 10 15 34 15-27m28 3 15 35 15-35m29-3 15 28 16-34m29-9 16 24 16-36" fill="#74334e"/>
+        </g>
+        <!-- warm lamps -->
+        <g opacity=".8"><path d="M872 745V523m-12-8h24l-4 40h-16zM1375 745V523m-12-8h24l-4 40h-16z" fill="#251624" stroke="#8d5c7a" stroke-width="3"/><path d="M864 521h16v26h-16zm503 0h16v26h-16z" fill="#e6b5d0"/></g>
+        <ellipse class="soft-pulse" cx="872" cy="534" rx="125" ry="123" fill="url(#light)"/><ellipse class="soft-pulse" cx="1375" cy="534" rx="135" ry="128" fill="url(#light)"/>
+        <ellipse cx="1159" cy="917" rx="265" ry="47" fill="#09080e" opacity=".8"/>
+        <!-- stylised seated mascot, original vector construction -->
+        <g transform="rotate(-3 1180 650)">
+          <path d="M1035 660q-49 32-51 108l26 67 70-12 25-99z" fill="url(#face)" stroke="#221727" stroke-width="3"/>
+          <path d="m1283 642 57 29q44 61 24 134l-60 13-38-108z" fill="url(#face)" stroke="#221727" stroke-width="3"/>
+          <path d="M1102 625h150l53 81 12 130q-133 51-253-2l14-126z" fill="url(#body)" stroke="#201522" stroke-width="4"/>
+          <path d="m1102 625 48 59 30-28 33 28 39-59" fill="#d5b9c9" opacity=".6"/>
+          <path d="m1128 687 42 151m-76-125-30 121m216-134 37 136" fill="none" stroke="#b45b79" opacity=".23" stroke-width="3"/>
+          <circle cx="1178" cy="725" r="7" fill="#d2a26d"/><circle cx="1184" cy="766" r="6" fill="#ab815d"/>
+          <path d="M1076 818q-78 3-89 66 8 40 97 27l75-35-9-56z" fill="url(#face)" stroke="#211726" stroke-width="3"/>
+          <path d="M1223 823q83-19 111 42 8 46-71 48l-86-27 4-58z" fill="url(#face)" stroke="#211726" stroke-width="3"/>
+          <path d="m998 880 67 8 64-34m73 6 66 25 51-5" fill="none" stroke="#ead1d4" stroke-opacity=".15" stroke-width="3"/>
+          <g class="kitty-head">
+            <path d="M1019 365 1010 229q40-4 109 52 75-18 134 1 58-67 105-59l-15 152q43 60 15 151-23 96-182 111-159-5-200-97-32-82 43-175z" fill="url(#face)" stroke="#2c2031" stroke-width="5"/>
+            <path d="m1010 229 9 136 100-84z" fill="#cfb1c6" opacity=".37"/><path d="m1019 365 66-44 34-40 57 84-17 108-183 67q-20-83 43-175z" fill="#e4c5d3" opacity=".16"/>
+            <path d="m1358 223-105 59 90 93z" fill="#a781a1" opacity=".27"/>
+            <path d="m1176 365 167 10q43 60 15 151l-83 61-116-114z" fill="#2a1e32" opacity=".14"/>
+            <path d="m1085 321-13 40 19 17-9 34 14 15-9 34" stroke="#594052" stroke-width="3" fill="none" opacity=".48"/>
+            <ellipse cx="1088" cy="443" rx="21" ry="29" fill="#151019" transform="rotate(-9 1088 443)"/>
+            <ellipse cx="1252" cy="441" rx="19" ry="27" fill="#151019" transform="rotate(7 1252 441)"/>
+            <circle class="soft-pulse" cx="1084" cy="440" r="3" fill="#d184a0" opacity=".55"/><circle cx="1248" cy="440" r="2.6" fill="#d184a0" opacity=".55"/>
+            <ellipse cx="1172" cy="492" rx="18" ry="12" fill="#c09b65" stroke="#73533e" stroke-width="3"/>
+            <path d="m1005 447-65-13m59 45-73 2m86 30-63 25m372-91 70-18m-62 51 77 2m-87 33 65 21" stroke="#211727" stroke-width="8" stroke-linecap="round"/>
+            <path d="m1075 473 4 30m170-35-6 24" stroke="#4e2c43" stroke-width="3" opacity=".5"/>
+            <!-- bow -->
+            <g transform="rotate(16 1302 320)"><path d="M1287 307q-82-87-98-39-22 26 1 48-12 42 27 51 35-1 70-30z" fill="url(#bow)" stroke="#331a2c" stroke-width="4"/><path d="M1313 306q75-92 98-43 32 25 8 54 19 42-20 51-38-2-87-29z" fill="url(#bow)" stroke="#331a2c" stroke-width="4"/><ellipse cx="1300" cy="322" rx="25" ry="35" fill="url(#bow)" stroke="#331a2c" stroke-width="4"/><path d="m1215 286 61 34-52 25m116-24 57-39m-63 51 58 12" stroke="#e298af" stroke-opacity=".23" fill="none" stroke-width="3"/></g>
+            <path d="M1015 372q-32 58-20 114" fill="none" stroke="#efc7db" opacity=".25" stroke-width="3"/>
+          </g>
+        </g>
+        <rect width="1600" height="1000" fill="url(#raindots)"/>
+        <ellipse cx="1100" cy="848" rx="700" ry="77" fill="url(#mist)"/><ellipse cx="1320" cy="750" rx="540" ry="50" fill="url(#mist)"/>
+      </svg>
+    </div>
+    <div class="light-haze"></div><div class="motes" id="motes"></div><div class="scene-shade"></div><div class="scene-vignette"></div>
+  </div>
+  <div class="spotlight" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg"><filter id="film-noise"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="100%" height="100%" filter="url(#film-noise)" opacity=".7"/></svg></div>
+  <i class="frame-corner tl" aria-hidden="true"></i><i class="frame-corner tr" aria-hidden="true"></i><i class="frame-corner bl" aria-hidden="true"></i><i class="frame-corner br" aria-hidden="true"></i>
+
+  <header class="topbar">
+    <a class="brand" href="#" data-open="main" aria-label="Volver al menú principal"><svg class="bow-mark" aria-hidden="true"><use href="#i-bow"/></svg><span class="brand-word">Sweet Paradise<span class="brand-sub">Abierto para siempre</span></span></a>
+    <div class="edition"><a class="sn-site-link" href="index.html" target="_top">← La web</a><span class="status-dot"></span><span class="mono">DEMO / 01</span></div>
+  </header>
+
+  <!-- MAIN -->
+  <section class="view main-view" data-view="main" aria-labelledby="main-title">
+    <div class="hero-copy">
+      <div class="hero-title-area"><div class="hero-pretitle">HELLO KITTY</div><h1 class="game-title" id="main-title"><span>Sweet</span><span><em>Nightmare</em></span></h1><p class="hero-tagline">Las luces siguen encendidas.<br>Alguien todavía te está esperando.</p></div>
+      <nav aria-label="Menú principal"><ul class="menu-list">
+        <li><button class="menu-button featured" data-open="chapters" data-autofocus><span class="menu-index">01</span><span>Comenzar</span><span class="menu-arrow" aria-hidden="true"><svg class="icon"><use href="#i-north"/></svg></span></button></li>
+        <li><button class="menu-button" id="continue-button" data-action="continue" disabled><span class="menu-index">02</span><span>Continuar<span class="save-hint" id="save-hint">Sin partida conectada</span></span><span class="menu-arrow" aria-hidden="true"><svg class="icon"><use href="#i-north"/></svg></span></button></li>
+        <li><button class="menu-button" data-open="settings"><span class="menu-index">03</span><span>Opciones</span><span class="menu-arrow" aria-hidden="true"><svg class="icon"><use href="#i-north"/></svg></span></button></li>
+        <li><button class="menu-button" data-open="archive"><span class="menu-index">04</span><span>Archivo del parque</span><span class="menu-arrow" aria-hidden="true"><svg class="icon"><use href="#i-north"/></svg></span></button></li>
+        <li><button class="menu-button" data-open="credits"><span class="menu-index">05</span><span>Créditos</span><span class="menu-arrow" aria-hidden="true"><svg class="icon"><use href="#i-north"/></svg></span></button></li>
+      </ul></nav>
+    </div>
+    <aside class="scene-caption"><span class="caption-number">UNA ÚLTIMA INVITACIÓN</span><span class="caption-title">Aquí nadie dice adiós.</span><p class="caption-sub">Un lazo rojo.<br>Un parque vacío. Una noche más.</p><a class="graphics-link" data-graphics-link href="./02_graficos_y_taquillas.html">Explorar la escena 3D <span aria-hidden="true"><svg class="icon"><use href="#i-north"/></svg></span></a></aside>
+  </section>
+
+  <!-- CHAPTER PICKER -->
+  <section class="view split-view" data-view="chapters" aria-labelledby="chapter-title" hidden>
+    <div class="intro-copy"><button class="back-button" data-open="main" data-autofocus><svg class="icon"><use href="#i-left"/></svg>Volver</button><div class="section-rule"></div><div class="eyebrow">Tu invitación te espera</div><h1 class="view-title" id="chapter-title">Bienvenido<br><em>al parque.</em></h1><p>El último visitante se marchó hace años. Pero esta noche, todas las atracciones se han encendido para ti.</p></div>
+    <article class="chapter-card">
+      <div class="chapter-art" aria-hidden="true"><svg viewBox="0 0 600 270" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="chapter-glow"><stop stop-color="#9b477166"/><stop offset="1" stop-color="#16101e"/></radialGradient></defs><rect width="600" height="270" fill="url(#chapter-glow)"/><path d="M0 250 300 180 600 250v20H0Z" fill="#4c2940" opacity=".5"/><g fill="#2e1b31" stroke="#af7f9d" stroke-opacity=".35"><path d="M165 270V113q135-110 270 0v157h-25V126q-110-80-220 0v144z"/><path d="M185 116q114-89 231 0" fill="none" stroke="#d3a2bf" stroke-width="2"/><path d="M210 130v140m25-147v147m25-157v157m140-140v140m-25-147v147m-25-157v157M190 170h220"/><path d="M145 270V147m-10-25h20l-3 30h-14zm310 148V147m-10-25h20l-3 30h-14z" stroke-width="2"/></g><path d="M140 127h10v20h-10zm300 0h10v20h-10z" fill="#e6a8ce"/><text x="300" y="84" text-anchor="middle" fill="#d4a0bc" font-family="Georgia,serif" font-size="13" letter-spacing="4">SWEET PARADISE</text><ellipse cx="300" cy="253" rx="230" ry="20" fill="#b786a522"/></svg><span class="chapter-number">01</span><span class="chapter-label">Vista de capítulo</span></div>
+      <div class="chapter-body"><div class="eyebrow">Bienvenido a Sweet Paradise</div><h2>La última visita</h2><p>Encuentra la invitación, reconoce las salidas y escucha con atención. No todas las puertas llevan de vuelta.</p><button class="primary" data-action="start-game">Entrar al parque<svg class="icon"><use href="#i-arrow"/></svg></button><div class="chapter-meta"><span>INTERFAZ DE MUESTRA</span><span>ESP · PRIMERA PERSONA</span></div></div>
+    </article>
+  </section>
+
+  <!-- SETTINGS -->
+  <section class="view settings-view" data-view="settings" aria-labelledby="settings-title" hidden>
+    <aside class="settings-aside"><button class="back-button" data-back data-autofocus><svg class="icon"><use href="#i-left"/></svg>Volver</button><h1 class="view-title" id="settings-title">A tu<br><em>manera.</em></h1><p>Encuentra el equilibrio entre la oscuridad y lo que necesitas ver.</p><div class="settings-note"><svg class="icon"><use href="#i-check"/></svg><span id="storage-message">Los cambios se conservan en este navegador.</span></div></aside>
+    <div class="settings-panel">
+      <div class="tabs" role="tablist" aria-label="Categorías de opciones"><button class="tab" id="tab-image" role="tab" aria-selected="true" aria-controls="panel-image" data-tab="image">Imagen</button><button class="tab" id="tab-audio" role="tab" aria-selected="false" aria-controls="panel-audio" data-tab="audio" tabindex="-1">Sonido</button><button class="tab" id="tab-access" role="tab" aria-selected="false" aria-controls="panel-access" data-tab="access" tabindex="-1">Accesibilidad</button></div>
+      <div class="settings-content">
+        <div id="panel-image" role="tabpanel" aria-labelledby="tab-image">
+          <div class="setting-row"><label for="profile"><span class="setting-label">Perfil visual</span><span class="setting-help">Partículas y ambiente de esta escena.</span></label><select id="profile" data-setting="profile"><option value="cinematic">Cinemático</option><option value="light">Ligero</option></select></div>
+          <div class="setting-row"><label for="brightness"><span class="setting-label">Brillo del escenario</span><span class="setting-help">Mantiene los textos legibles.</span></label><div class="range-field"><input id="brightness" type="range" min="70" max="140" step="5" data-setting="brightness"><output for="brightness" data-output="brightness"></output></div></div>
+          <div class="setting-row"><label for="grain"><span class="setting-label">Grano de película</span><span class="setting-help">Una huella analógica sutil.</span></label><div class="range-field"><input id="grain" type="range" min="0" max="100" step="5" data-setting="grain"><output for="grain" data-output="grain"></output></div></div>
+          <div class="setting-row"><label for="vignette"><span class="setting-label">Oscuridad de los bordes</span><span class="setting-help">Intensidad de la viñeta.</span></label><div class="range-field"><input id="vignette" type="range" min="0" max="100" step="5" data-setting="vignette"><output for="vignette" data-output="vignette"></output></div></div>
+        </div>
+        <div id="panel-audio" role="tabpanel" aria-labelledby="tab-audio" hidden>
+          <div class="setting-row"><label for="muted"><span class="setting-label">Silenciar</span><span class="setting-help">Control general del sonido.</span></label><input id="muted" class="switch" type="checkbox" data-setting="muted"></div>
+          <div class="setting-row"><label for="volume"><span class="setting-label">Volumen general</span><span class="setting-help">Un ambiente suave, sin sobresaltos.</span></label><div class="range-field"><input id="volume" type="range" min="0" max="100" step="5" data-setting="volume"><output for="volume" data-output="volume"></output></div></div>
+          <div class="setting-row"><label for="ambience"><span class="setting-label">Ambiente del menú</span><span class="setting-help">Un eco lejano del parque.</span></label><input id="ambience" class="switch" type="checkbox" data-setting="ambience"></div>
+          <div class="setting-row"><label for="uiSounds"><span class="setting-label">Sonidos de interfaz</span><span class="setting-help">Respuesta discreta al seleccionar.</span></label><input id="uiSounds" class="switch" type="checkbox" data-setting="uiSounds"></div>
+        </div>
+        <div id="panel-access" role="tabpanel" aria-labelledby="tab-access" hidden>
+          <div class="setting-row"><label for="reducedMotion"><span class="setting-label">Movimiento reducido</span><span class="setting-help">Detiene partículas y movimientos decorativos.</span></label><input id="reducedMotion" class="switch" type="checkbox" data-setting="reducedMotion"></div>
+          <div class="setting-row"><label for="highContrast"><span class="setting-label">Mayor contraste</span><span class="setting-help">Refuerza textos y contornos.</span></label><input id="highContrast" class="switch" type="checkbox" data-setting="highContrast"></div>
+          <div class="setting-row"><label for="textScale"><span class="setting-label">Tamaño de interfaz</span><span class="setting-help">Textos y controles principales.</span></label><select id="textScale" data-setting="textScale"><option value="1">Normal</option><option value="1.12">Mediano</option><option value="1.25">Grande</option></select></div>
+          <div class="setting-row"><label for="hints"><span class="setting-label">Atajos en pantalla</span><span class="setting-help">Muestra las ayudas de teclado.</span></label><input id="hints" class="switch" type="checkbox" data-setting="hints"></div>
+        </div>
+      </div>
+      <div class="settings-bottom"><button class="text-button" data-reset>Restablecer valores</button><button class="primary" data-back>Listo<svg class="icon"><use href="#i-check"/></svg></button></div>
+    </div>
+  </section>
+
+  <!-- ARCHIVE. User-provided artwork is embedded as original PNG bytes. -->
+  <section class="view archive-view" data-view="archive" aria-labelledby="archive-title" hidden>
+    <div class="archive-head"><div><button class="back-button" data-open="main" data-autofocus><svg class="icon"><use href="#i-left"/></svg>Volver</button><h1 class="view-title" id="archive-title">El archivo <em>del parque.</em></h1></div><p>Una sonrisa en la portada.<br>Una historia distinta al otro lado.</p></div>
+    <div class="archive-grid"><figure class="artwork-card"><img id="archive-art" src="assets/images/portada-sweet-paradise.png" width="1672" height="941" alt="Portada de Hello Kitty: Sweet Nightmare, con los personajes y la entrada del parque Sweet Paradise bajo una luz rosa de terror."><figcaption><div><strong>Sweet Paradise</strong>Portada del proyecto · arte promocional</div><span class="mono">01 / 01</span></figcaption></figure><article class="archive-note"><svg class="big-bow" aria-hidden="true"><use href="#i-bow"/></svg><div class="eyebrow">La misma identidad</div><h2>Adorable.<br>Hasta medianoche.</h2><p>El rosa del parque se apaga entre sombras ciruela. El rojo del lazo permanece como una señal. Todo parece familiar, pero algo ha cambiado.</p><p class="small">Este archivo contiene arte de presentación. Los capítulos, logros y objetos obtenidos se conectarán al progreso del juego.</p><div class="palette" aria-label="Paleta de color"><span style="background:#100e17"></span><span style="background:#1d1424"></span><span style="background:#d96586"></span><span style="background:#f2d2db"></span><span style="background:#f5eee7"></span></div></article></div>
+    <nav aria-label="Más contenido del archivo"><a class="graphics-link" href="03_visor_modelos.html">Ver personajes en 3D <svg class="icon" aria-hidden="true"><use href="#i-north"/></svg></a></nav>
+  </section>
+
+  <!-- PRESENTATION HUD: sample values, not a game/save implementation. -->
+  <section class="view hud-view" data-view="hud" aria-label="Demostración del HUD" hidden>
+    <div class="hud-top"><div class="hud-objective"><div class="eyebrow">Capítulo 01 · La última visita</div><p>Una invitación olvidada.</p><small>Revisa la carta antes de entrar al parque.</small></div><button class="hud-pause" data-open="pause" aria-label="Abrir pausa" data-autofocus><svg class="icon"><use href="#i-pause"/></svg></button></div>
+    <div class="reticle" aria-hidden="true"></div><button class="hud-interact" data-open="inventory"><kbd class="shortcut-hint">E</kbd>Examinar la invitación</button>
+    <div class="hud-bottom"><div class="hud-bars"><div class="hud-meter"><div class="hud-meter-head"><span>LINTERNA</span><span>87 %</span></div><div class="hud-meter-track"><span class="hud-meter-fill" style="width:87%"></span></div></div><div class="hud-meter"><div class="hud-meter-head"><span>RESISTENCIA</span><span>100 %</span></div><div class="hud-meter-track"><span class="hud-meter-fill" style="width:100%;opacity:.6"></span></div></div></div><div class="hud-tools"><button class="hud-tool" id="flashlight-button" data-flashlight aria-label="Activar efecto de linterna" aria-pressed="false"><svg class="icon"><use href="#i-lamp"/></svg></button><button class="hud-tool" data-open="inventory" aria-label="Ver invitación"><svg class="icon"><use href="#i-bag"/></svg></button><a class="hud-tool" data-graphics-link href="./02_graficos_y_taquillas.html" aria-label="Abrir escena 3D"><svg class="icon"><use href="#i-arrow"/></svg></a></div></div>
+    <div class="hud-demo-label">Vista de interfaz · datos de ejemplo · <span class="shortcut-hint">Esc: pausa</span></div>
+  </section>
+
+  <!-- PAUSE -->
+  <section class="view modal-view" data-view="pause" role="dialog" aria-modal="true" aria-labelledby="pause-title" hidden><div class="modal-card"><div class="eyebrow">En pausa</div><h1 class="view-title" id="pause-title">Un momento<br><em>de silencio.</em></h1><div class="modal-actions"><button class="primary" data-action="resume" data-autofocus>Continuar<svg class="icon"><use href="#i-arrow"/></svg></button><button class="secondary" data-open="settings">Opciones</button><button class="secondary" data-action="return-menu">Volver al menú</button></div><p class="small muted" style="margin:20px 0 0">Vista de presentación · no hay una partida en curso.</p></div></section>
+
+  <!-- LETTER / INVENTORY SAMPLE -->
+  <section class="view modal-view" data-view="inventory" role="dialog" aria-modal="true" aria-labelledby="letter-title" hidden><article class="letter"><svg class="bow-mark" aria-hidden="true"><use href="#i-bow"/></svg><div class="eyebrow">Sweet Paradise · Invitación personal</div><h1 id="letter-title" class="sr-only">Una última invitación</h1><h2 aria-hidden="true">Una última<br><em>invitación.</em></h2><p>Hemos guardado tu sitio.<br>Las luces se encenderán a medianoche.<br>Esta vez, quédate un poco más.</p><div class="eyebrow" style="margin-top:22px">Te esperamos · 00:00</div><button class="primary" data-open="hud" data-autofocus>Cerrar la carta</button><p class="letter-note">Documento de muestra · vista de inventario.</p></article></section>
+
+  <!-- CREDITS -->
+  <section class="view modal-view" data-view="credits" role="dialog" aria-modal="true" aria-labelledby="credits-title" hidden><div class="modal-card"><button class="modal-close" data-open="main" aria-label="Cerrar créditos"><svg class="icon"><use href="#i-close"/></svg></button><div class="eyebrow">Detrás del lazo</div><h1 class="view-title" id="credits-title">Hecho con<br><em>curiosidad.</em></h1><div class="credits-body"><p><strong>Hello Kitty: Sweet Nightmare</strong><br>Un proyecto de <a href="https://rubensteamgames.es" target="_blank" rel="noopener noreferrer">Ruben’s Team Games ↗︎</a>.<br>Terror de fans, gratuito y no oficial.</p><p>Personajes y marcas de Hello Kitty y Sanrio pertenecen a sus titulares. La portada procede de las referencias aportadas para este proyecto.</p><hr class="credit-rule"><p>Dirección visual, escena vectorial, interfaz y ambiente sintetizado preparados para esta demostración. Las pantallas de juego muestran datos de ejemplo.</p></div><button class="secondary" data-open="main" data-autofocus>Volver al parque</button></div></section>
+
+  <footer class="screen-footer"><div class="footer-controls"><button class="footer-button" id="sound-button" data-sound aria-pressed="false"><svg class="icon"><use id="sound-icon" href="#i-mute"/></svg><span class="button-text" id="sound-label">Activar sonido</span></button><button class="footer-button" data-fullscreen aria-label="Alternar pantalla completa"><svg class="icon"><use href="#i-expand"/></svg><span class="button-text">Pantalla completa</span></button><span class="small muted shortcut-hint" style="font-size:9px"><kbd>Esc</kbd> Volver</span></div><div class="footer-note"><a class="sn-studio-link" href="https://rubensteamgames.es" target="_blank" rel="noopener noreferrer"><img src="assets/images/rubens-team-games.webp" alt="" width="19" height="19">Ruben’s Team Games ↗︎</a><br>Fangame gratuito y no oficial.</div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</main>
+<noscript><p class="root-error">Activa JavaScript para navegar por las pantallas y probar los ajustes de esta demostración.</p></noscript>
+
+<script src="assets/js/menu.js"></script>
+</body>
+</html>
